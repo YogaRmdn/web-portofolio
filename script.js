@@ -105,6 +105,10 @@ document.addEventListener('DOMContentLoaded', () => {
       { img: 'img/sertifikat10.png', title: 'Cyber USTI' },
       { img: 'img/sertifikat11.png', title: 'Workshop Cyber USTI' },
       { img: 'img/sertifikat12.png', title: 'Fundamental Network Administrator' },
+      { img: 'img/sertifikat13.jpg', title: 'Sertifikat 13' },
+      { img: 'img/sertifikat14.jpg', title: 'Sertifikat 14' },
+      { img: 'img/sertifikat15.jpg', title: 'Sertifikat 15' },
+      { img: 'img/sertifikat16.jpg', title: 'Sertifikat 16' },
     ];
 
     const certGrid = document.getElementById('certGrid');

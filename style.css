@@ -141,6 +141,22 @@
       box-shadow: 0 0 40px rgba(6,182,212,.04), inset 0 0 40px rgba(6,182,212,.02);
     }
 
+    .app-box {
+      background: linear-gradient(135deg, rgba(168,85,247,.02) 0%, rgba(168,85,247,.06) 100%);
+      transition: all .4s ease;
+    }
+    .app-box:hover {
+      border-color: rgba(168,85,247,.2) !important;
+      box-shadow: 0 0 40px rgba(168,85,247,.04), inset 0 0 40px rgba(168,85,247,.02);
+    }
+    .app-box .project-link:hover {
+      border-color: #a855f7;
+      color: #a855f7;
+      background: rgba(168,85,247,.08);
+      box-shadow: 0 0 20px rgba(168,85,247,.1);
+      transform: translateY(-2px);
+    }
+
     .project-link {
       padding: 5px 14px;
       border-radius: 8px;
